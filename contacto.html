@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Mirador del Sur | Reservas y Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Hotel Mirador del Sur</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="habitaciones.html">Habitaciones</a></li>
+          <li><a href="servicios.html">Servicios y Tarifas</a></li>
+          <li><a href="contacto.html" class="active" aria-current="page">Reservas y Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow-container">
+      <h1>Solicita tu reserva o consulta</h1>
+      <p>Rellena el formulario y nuestro equipo te responderá en menos de 24 horas.</p>
+
+      <form action="#" method="post" class="booking-form">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Ej. Lucía Navarro">
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required placeholder="lucia@ejemplo.com">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="entrada">Fecha de entrada</label>
+            <input type="date" id="entrada" name="entrada" required>
+          </div>
+          <div class="form-group">
+            <label for="huespedes">Número de huéspedes</label>
+            <input type="number" id="huespedes" name="huespedes" min="1" max="6" value="2" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="habitacion-preferida">Habitación preferida</label>
+          <select id="habitacion-preferida" name="habitacion_preferida">
+            <option value="doble-estandar">Doble Estándar</option>
+            <option value="superior-vista-mar">Superior Vista Mar</option>
+            <option value="familiar-jardin">Familiar Jardín</option>
+            <option value="suite-mirador">Suite Mirador</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Régimen de estancia</legend>
+          <label class="choice-item">
+            <input type="radio" name="regimen" value="solo-alojamiento" checked>
+            Solo alojamiento
+          </label>
+          <label class="choice-item">
+            <input type="radio" name="regimen" value="desayuno">
+            Alojamiento y desayuno
+          </label>
+          <label class="choice-item">
+            <input type="radio" name="regimen" value="media-pension">
+            Media pensión
+          </label>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <legend>Servicios adicionales (opcional)</legend>
+          <label class="choice-item">
+            <input type="checkbox" name="extras" value="parking">
+            Plaza de aparcamiento privada
+          </label>
+          <label class="choice-item">
+            <input type="checkbox" name="extras" value="traslado">
+            Servicio de traslado desde estación o aeropuerto
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="comentarios">Peticiones especiales</label>
+          <textarea id="comentarios" name="comentarios" rows="4" placeholder="Cuna, hora estimada de llegada, alergias..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="choice-item">
+            <input type="checkbox" name="privacidad" required>
+            Acepto la política de privacidad y el tratamiento de mis datos para gestionar la consulta.
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p><strong>Hotel Mirador del Sur</strong> · Reservas: reservas@miradordelsur.es</p>
+      <p>
+        Imágenes de bancos libres acreditadas en el proyecto. Contenido propio bajo licencia Creative Commons BY-NC 4.0.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
